@@ -3,8 +3,6 @@ Repositório com exercícios e práticas desenvolvidos durante o curso de Java d
 
 📚 Conteúdo Estudado
 
-Ao longo do curso, foram abordados os seguintes módulos:
-
 🔹 Fundamentos
 
 🔹 Estruturas de Controle
